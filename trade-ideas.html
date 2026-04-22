@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock Sense AI — Trade Ideas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">↗</div>
+      <div>
+        <div class="brand-name">Stock Sense AI</div>
+        <div class="brand-tag">Smart Trading Insights</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a class="nav-pill" href="index.html"><span class="icon">↗</span> Home</a>
+      <a class="nav-pill active" href="trade-ideas.html"><span class="icon">▦</span> Trade Ideas</a>
+      <a class="nav-pill" href="portfolio.html"><span class="icon">▢</span> Portfolio</a>
+      <a class="nav-pill" href="pricing.html"><span class="icon">$</span> Pricing</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="section-title">Trade Ideas</h1>
+    <p class="section-sub">AI‑powered stock recommendations ranked by performance potential</p>
+
+    <section class="filter-card">
+      <div class="filter-row">
+        <strong>Filters</strong>
+        <span class="filter-label">Direction:</span>
+        <span class="pill green">↗ Long</span>
+        <span class="pill">↘ Short</span>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">Investment Horizon:</span>
+        <span class="pill">Short</span>
+        <span class="pill active">Medium</span>
+        <span class="pill">Long</span>
+      </div>
+    </section>
+
+    <section class="ideas-table">
+      <div class="table-head">
+        <div>Rank</div>
+        <div>Company</div>
+        <div>Country</div>
+        <div>Win Rate</div>
+        <div>AI Score</div>
+        <div>Avg. Perf %</div>
+        <div>Market Cap</div>
+        <div>3M Trend</div>
+      </div>
+
+      <div class="table-row clickable" onclick="location.href='stock-detail.html'" tabindex="0" onkeypress="if(event.key==='Enter'){location.href='stock-detail.html'}">
+        <div class="rank-circle">1</div>
+        <div class="company">
+          <strong><a href="stock-detail.html">NVDA</a></strong>
+          <span>NVIDIA Corporation</span>
+        </div>
+        <div>🇺🇸 USA</div>
+        <div>92%</div>
+        <div class="score-pill">9.3</div>
+        <div class="perf">+45.2%</div>
+        <div>$2.1T</div>
+        <div class="trend">
+          <svg viewBox="0 0 120 36" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 30 L20 14 L36 20 L52 8 L68 22 L84 12 L100 18 L116 10" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="table-row clickable" onclick="location.href='stock-detail.html'" tabindex="0" onkeypress="if(event.key==='Enter'){location.href='stock-detail.html'}">
+        <div class="rank-circle">2</div>
+        <div class="company">
+          <strong>AXP</strong>
+          <span>American Express</span>
+        </div>
+        <div>🇺🇸 USA</div>
+        <div>89%</div>
+        <div class="score-pill">9.2</div>
+        <div class="perf">+38.7%</div>
+        <div>$152B</div>
+        <div class="trend">
+          <svg viewBox="0 0 120 36" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 26 L20 10 L36 22 L52 14 L68 26 L84 8 L100 20 L116 14" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="table-row clickable" onclick="location.href='stock-detail.html'" tabindex="0" onkeypress="if(event.key==='Enter'){location.href='stock-detail.html'}">
+        <div class="rank-circle">3</div>
+        <div class="company">
+          <strong>AAPL</strong>
+          <span>Apple Inc</span>
+        </div>
+        <div>🇺🇸 USA</div>
+        <div>88%</div>
+        <div class="score-pill">9.0</div>
+        <div class="perf">+42.1%</div>
+        <div>$2.8T</div>
+        <div class="trend">
+          <svg viewBox="0 0 120 36" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 28 L20 16 L36 22 L52 10 L68 26 L84 14 L100 24 L116 12" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="table-row clickable" onclick="location.href='stock-detail.html'" tabindex="0" onkeypress="if(event.key==='Enter'){location.href='stock-detail.html'}">
+        <div class="rank-circle">4</div>
+        <div class="company">
+          <strong>MSFT</strong>
+          <span>Microsoft Corporation</span>
+        </div>
+        <div>🇺🇸 USA</div>
+        <div>87%</div>
+        <div class="score-pill">8.9</div>
+        <div class="perf">+39.5%</div>
+        <div>$2.5T</div>
+        <div class="trend">
+          <svg viewBox="0 0 120 36" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 24 L20 30 L36 12 L52 18 L68 8 L84 26 L100 14 L116 20" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="table-row clickable" onclick="location.href='stock-detail.html'" tabindex="0" onkeypress="if(event.key==='Enter'){location.href='stock-detail.html'}">
+        <div class="rank-circle">5</div>
+        <div class="company">
+          <strong>AMZN</strong>
+          <span>Amazon.com Inc</span>
+        </div>
+        <div>🇺🇸 USA</div>
+        <div>86%</div>
+        <div class="score-pill">8.8</div>
+        <div class="perf">+36.8%</div>
+        <div>$1.7T</div>
+        <div class="trend">
+          <svg viewBox="0 0 120 36" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 22 L20 24 L36 10 L52 18 L68 28 L84 12 L100 18 L116 8" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="table-row clickable" onclick="location.href='stock-detail.html'" tabindex="0" onkeypress="if(event.key==='Enter'){location.href='stock-detail.html'}">
+        <div class="rank-circle">6</div>
+        <div class="company">
+          <strong>GOOGL</strong>
+          <span>Alphabet Inc</span>
+        </div>
+        <div>🇺🇸 USA</div>
+        <div>85%</div>
+        <div class="score-pill">8.7</div>
+        <div class="perf">+34.2%</div>
+        <div>$1.8T</div>
+        <div class="trend">
+          <svg viewBox="0 0 120 36" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 20 L20 30 L36 14 L52 22 L68 10 L84 24 L100 16 L116 12" />
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

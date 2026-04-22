@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock Sense AI — Search</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">↗</div>
+      <div>
+        <div class="brand-name">Stock Sense AI</div>
+        <div class="brand-tag">Smart Trading Insights</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a class="nav-pill" href="index.html"><span class="icon">↗</span> Home</a>
+      <a class="nav-pill" href="trade-ideas.html"><span class="icon">▦</span> Trade Ideas</a>
+      <a class="nav-pill" href="portfolio.html"><span class="icon">▢</span> Portfolio</a>
+      <a class="nav-pill" href="pricing.html"><span class="icon">$</span> Pricing</a>
+    </nav>
+  </header>
+
+  <div class="modal open" aria-hidden="false">
+    <div class="modal-card">
+      <div class="modal-header">
+        <span>Active Search Overlay</span>
+        <a class="close-btn" href="index.html">✕</a>
+      </div>
+      <div class="modal-body">
+        <div class="search-row">
+          🔍
+          <input type="text" placeholder="Search stocks, tickers..." />
+        </div>
+        <div class="section-sub" style="margin-top: 14px;">List of 10 tickers</div>
+        <div class="ticker-list">
+          <div class="ticker-item">
+            <div class="ticker-flag">🇬🇧</div>
+            <div>
+              <strong>BCS</strong><br />Barclays PLC
+            </div>
+            <div class="ai-score">8.5</div>
+          </div>
+          <div class="ticker-item">
+            <div class="ticker-flag">🇺🇸</div>
+            <div>
+              <strong>AXP</strong><br />American Express
+            </div>
+            <div class="ai-score">9.2</div>
+          </div>
+          <div class="ticker-item">
+            <div class="ticker-flag">🇺🇸</div>
+            <div>
+              <strong>AMZN</strong><br />Amazon.com Inc
+            </div>
+            <div class="ai-score">8.8</div>
+          </div>
+          <div class="ticker-item">
+            <div class="ticker-flag">🇺🇸</div>
+            <div>
+              <strong>AAPL</strong><br />Apple Inc
+            </div>
+            <div class="ai-score">9.0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
